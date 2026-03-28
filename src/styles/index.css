@@ -5,18 +5,46 @@
 }
 
 :root {
-  --color-bg: #f8f9fa;
-  --color-surface: #ffffff;
-  --color-primary: #4f46e5;
-  --color-primary-hover: #4338ca;
-  --color-secondary: #6b7280;
-  --color-text: #111827;
-  --color-text-muted: #6b7280;
-  --color-border: #e5e7eb;
   --navbar-height: 64px;
   --radius: 8px;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Midnight Theme - Dark blue/purple */
+[data-theme='midnight'] {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-secondary: #94a3b8;
+  --color-text: #f1f5f9;
+  --color-text-muted: #cbd5e1;
+  --color-border: #334155;
+}
+
+/* Emerald Theme - Green */
+[data-theme='emerald'] {
+  --color-bg: #ecfdf5;
+  --color-surface: #f0fdf4;
+  --color-primary: #10b981;
+  --color-primary-hover: #059669;
+  --color-secondary: #6b7280;
+  --color-text: #065f46;
+  --color-text-muted: #047857;
+  --color-border: #d1fae5;
+}
+
+/* Solarized Theme - Warm/Orange */
+[data-theme='solarized'] {
+  --color-bg: #fef6e4;
+  --color-surface: #fffbf0;
+  --color-primary: #f97316;
+  --color-primary-hover: #ea580c;
+  --color-secondary: #854d0e;
+  --color-text: #7c2d12;
+  --color-text-muted: #92400e;
+  --color-border: #fed7aa;
 }
 
 body {

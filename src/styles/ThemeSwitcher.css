@@ -1,0 +1,49 @@
+.theme-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  padding-right: 1rem;
+}
+
+.theme-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.theme-select {
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius);
+  border: 2px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.theme-select:hover {
+  border-color: var(--color-primary);
+}
+
+.theme-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.theme-select option {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+  .theme-switcher {
+    padding-right: 0.5rem;
+  }
+
+  .theme-label {
+    display: none;
+  }
+}

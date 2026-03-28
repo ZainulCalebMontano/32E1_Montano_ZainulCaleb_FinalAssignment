@@ -42,11 +42,11 @@
 
 .nav-link:hover {
   color: var(--color-primary);
-  background-color: #eff0fe;
+  background-color: rgba(99, 102, 241, 0.1);
 }
 
 .nav-link.active {
   color: var(--color-primary);
-  background-color: #eff0fe;
+  background-color: rgba(99, 102, 241, 0.15);
   font-weight: 700;
 }
